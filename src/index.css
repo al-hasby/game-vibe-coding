@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Space+Grotesk:wght@300..700&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Space Grotesk", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+/* Custom background grit texture */
+.artistic-noise::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.04;
+  mix-blend-mode: overlay;
+  background-image: url('https://www.transparenttextures.com/patterns/asfalt-dark.png');
+  z-index: 45;
+}
+
+/* Elegant sketch border outlines */
+.sketchy-border {
+  border: 2px solid rgba(255, 255, 255, 0.4);
+  box-shadow: 0 0 0 4px rgba(0, 0, 0, 1), 0 0 0 6px rgba(255, 255, 255, 0.2);
+}
+
+.sketchy-border-black {
+  border: 2px solid rgba(0, 0, 0, 0.8);
+  box-shadow: 0 0 0 4px rgba(255, 255, 255, 1), 0 0 0 6px rgba(0, 0, 0, 0.15);
+}
+
+/* Playful shaky keys for items */
+@keyframes sketch-shiver {
+  0% { transform: translate(0, 0) rotate(0deg); }
+  25% { transform: translate(0.5px, -0.5px) rotate(-0.3deg); }
+  50% { transform: translate(-0.5px, 0.5px) rotate(0.3deg); }
+  75% { transform: translate(0.5px, 0.5px) rotate(-0.3deg); }
+  100% { transform: translate(-0.5px, -0.5px) rotate(0.3deg); }
+}
+
+.animate-sketch-shiver {
+  animation: sketch-shiver 0.2s infinite alternate;
+}

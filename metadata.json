@@ -1,0 +1,6 @@
+{
+  "name": "Pixel RPG Adventure",
+  "description": "An emotional pixel RPG adventure with OMORI-inspired turn-based emotion combat, nostalgic canvas-based tile exploration, and customized retro sound effects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
